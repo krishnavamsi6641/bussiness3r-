@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tidewater Coffee Roasters – Fresh coffee delivered every two weeks</title>
+  <meta name="description" content="Small-batch coffee roasted to order and shipped within 48 hours. Pick a roast, set a schedule, pause anytime.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top">Tidewater</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" class="nav">
+      <a href="#how">How it works</a>
+      <a href="#plans">Plans</a>
+      <a href="#faq">Questions</a>
+      <a class="btn btn-small" href="#contact">Start a subscription</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <h1>Coffee roasted on Monday, in your kitchen by Wednesday.</h1>
+        <p class="lead">We roast small batches to order and ship within 48 hours, so every bag arrives at its best.</p>
+        <a class="btn" href="#contact">Start a subscription</a>
+      </div>
+
+      <div class="picker" aria-labelledby="picker-title">
+        <h2 id="picker-title">Pick a roast</h2>
+        <div class="picker-tabs" role="tablist">
+          <button role="tab" aria-selected="true" data-roast="light">Light</button>
+          <button role="tab" aria-selected="false" data-roast="medium">Medium</button>
+          <button role="tab" aria-selected="false" data-roast="dark">Dark</button>
+        </div>
+        <div class="picker-panel" role="tabpanel" aria-live="polite">
+          <p class="roast-name" id="roast-name"></p>
+          <p id="roast-notes"></p>
+          <p class="roast-meta" id="roast-meta"></p>
+          <div class="roast-bar" aria-hidden="true"><span id="roast-fill"></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how">
+      <h2>How it works</h2>
+      <ol class="steps">
+        <li><h3>Choose your roast</h3><p>Light, medium, dark, or a mix. Ground or whole bean.</p></li>
+        <li><h3>Set your schedule</h3><p>Every week, every two weeks, or monthly. Change it whenever you like.</p></li>
+        <li><h3>We roast and ship</h3><p>Your order is roasted the day it ships and arrives in 2 to 3 days.</p></li>
+      </ol>
+    </section>
+
+    <section class="section section-tint" id="plans">
+      <h2>Plans</h2>
+      <p class="section-lead">Free shipping on every plan. Pause or cancel in two clicks.</p>
+      <div class="plans">
+        <article class="plan">
+          <h3>Solo</h3>
+          <p class="price">$14<span>/ bag</span></p>
+          <p>One 12 oz bag per delivery. Good for one daily cup.</p>
+        </article>
+        <article class="plan plan-featured">
+          <h3>Household</h3>
+          <p class="price">$26<span>/ 2 bags</span></p>
+          <p>Two 12 oz bags per delivery. Mix two roasts if you like.</p>
+        </article>
+        <article class="plan">
+          <h3>Office</h3>
+          <p class="price">$60<span>/ 5 lb</span></p>
+          <p>Five pounds per delivery, with an invoice for your team.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <h2>Questions</h2>
+      <div class="faq">
+        <details><summary>How fresh is the coffee?</summary><p>Beans are roasted the day your order ships. Each bag shows its roast date.</p></details>
+        <details><summary>Can I skip a delivery?</summary><p>Yes. Skip or pause any delivery up to 48 hours before it ships.</p></details>
+        <details><summary>Where do you ship?</summary><p>Anywhere in the contiguous United States.</p></details>
+        <details><summary>What if I don't like a roast?</summary><p>Tell us within 14 days and we'll send a different roast at no cost.</p></details>
+      </div>
+    </section>
+
+    <section class="section section-tint" id="contact">
+      <h2>Start a subscription</h2>
+      <p class="section-lead">Tell us what you'd like and we'll email you within one business day.</p>
+      <form id="contact-form" novalidate>
+        <label>Name
+          <input type="text" name="name" autocomplete="name" required>
+          <span class="error" aria-live="polite"></span>
+        </label>
+        <label>Email
+          <input type="email" name="email" autocomplete="email" required>
+          <span class="error" aria-live="polite"></span>
+        </label>
+        <label>Plan
+          <select name="plan">
+            <option>Solo</option><option>Household</option><option>Office</option>
+          </select>
+        </label>
+        <label>Notes (optional)
+          <textarea name="message" rows="4"></textarea>
+        </label>
+        <button class="btn" type="submit">Send request</button>
+        <p class="form-status" id="form-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Tidewater Coffee Roasters</p>
+    <p><a href="mailto:hello@example.com">hello@example.com</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
